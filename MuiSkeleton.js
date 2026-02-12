@@ -1,0 +1,18 @@
+import React from 'react';
+import Skeleton from '@mui/material/Skeleton';
+import Stack from '@mui/material/Stack';
+
+function MuiSkeleton(){
+    return(
+        <>
+        <h2 style={{color:"white" ,textAlign:"center", backgroundColor:"#6f1d1b", padding:"15px"}}>Skeleton</h2>
+        <Stack spacing={2}>
+        <Skeleton variant="text" />
+        <Skeleton variant="circular" width={40} height={40} />
+        <Skeleton variant="rectangular" width={210} height={118} />
+        <Skeleton variant="rounded" width={210} height={60} />
+        </Stack>
+        </>
+    );
+}
+export default MuiSkeleton;             
